@@ -35,6 +35,10 @@
 
 ## works
 
+### 🎬 [anime-readme-card](https://github.com/nikitchxd/anime-readme-card)
+
+Real-time anime profile SVG card generator for GitHub READMEs supporting AnimeOn, Shikimori, AniList, MyAnimeList, and Kitsu — with live watching status, online/offline indicator, themes, and 100% completed list filtering.
+
 ### 🖥️ [capri-desktop](https://github.com/lachydotmcg/capri-desktop)
 
 A quiet desktop companion for Windows written in C#. Contributed smoke test grouping, single-step runner flags, and local build filtering ([PR #439](https://github.com/lachydotmcg/capri-desktop/pull/439)) so local checks stay fast while full CI remains intact.
@@ -63,8 +67,6 @@ A quiet desktop companion for Windows written in C#. Contributed smoke test grou
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikitchxd&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&bg_color=0d1117&icon_color=6e85a3&title_color=8ba3bf&text_color=c9d1d9)
-
-[![Discord Live](https://lanyard.cnrad.dev/api/1516807379172200622?bg=0d1117&theme=dark&hideDiscrim=true&borderRadius=8px&idleMessage=tokyo%20rain...)](https://discord.com/users/1516807379172200622)
 
 [![AnimeOn](assets/animeon.svg)](https://animeon.cc/user/nikitchxd)
 
