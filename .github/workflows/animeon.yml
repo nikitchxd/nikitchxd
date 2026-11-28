@@ -17,7 +17,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Generate AnimeOn SVG
-        run: python scripts/update_animeon.py
+        run: |
+          git clone --depth 1 https://github.com/nikitchxd/anime-readme-card.git /tmp/anime-card
+          PYTHONPATH=/tmp/anime-card python -m anime_card.cli \
+            --provider animeon \
+            --user nikitchxd \
+            --theme tokyo-rain \
+            --lang ru \
+            --out assets/animeon.svg
       - name: Commit updated SVG
         run: |
           if git diff --quiet assets/animeon.svg; then
