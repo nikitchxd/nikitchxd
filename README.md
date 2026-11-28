@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=8BA3BF&center=true&vCenter=true&width=640&lines=tokyo+rain.+quiet+nights.+still+writing+code.;we+looked+at+the+same+sky,+from+different+cities.;i+don%27t+even+know+what+tomorrow+will+bring...;still+searching+for+someone+in+the+crowd.;moscow+(utc%2B3)+%C2%B7+python+%C2%B7+c)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1400&color=8BA3BF&center=true&vCenter=true&width=420&lines=tokyo+rain.)](https://git.io/typing-svg)
 
 <br/>
 
@@ -27,47 +27,46 @@
 *Кажется, я всё ещё ищу кого-то в толпе —*
 *и всё так же не знаю, что со мной будет завтра.*
 
-`Moscow · UTC+3` &nbsp; `quiet nights` &nbsp; `python & c`
+`Moscow · UTC+3`
 
 <br clear="right"/>
 
 ---
 
-## what i've worked on
+## works
 
 ### 🖥️ [capri-desktop](https://github.com/lachydotmcg/capri-desktop)
 
 A quiet desktop companion for Windows written in C#. Contributed smoke test grouping, single-step runner flags, and local build filtering ([PR #439](https://github.com/lachydotmcg/capri-desktop/pull/439)) so local checks stay fast while full CI remains intact.
 
-`C#` `PowerShell` `Windows`
-
 ---
 
-<img src="assets/manga.jpg" width="175" align="right" alt="Monochrome manga panel"/>
+<img src="assets/alarms.jpg" width="175" align="right" alt="Japanese alarms"/>
 
-## stack
+<br/>
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=8ba3bf)
-![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=8ba3bf)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=8ba3bf)
+<p>
+  <a href="https://steamcommunity.com/profiles/76561198758345619/"><img src="https://img.shields.io/badge/Steam-161b22?style=for-the-badge&logo=steam&logoColor=8ba3bf" alt="Steam"/></a>
+  <a href="https://discord.com/users/1516807379172200622"><img src="https://img.shields.io/badge/Discord-161b22?style=for-the-badge&logo=discord&logoColor=8ba3bf" alt="Discord"/></a>
+</p>
 
-## links
-
-[![Steam](https://img.shields.io/badge/Steam-161b22?style=for-the-badge&logo=steam&logoColor=8ba3bf)](https://steamcommunity.com/profiles/76561198758345619/)
-[![Discord](https://img.shields.io/badge/Discord-nikitchxd-161b22?style=for-the-badge&logo=discord&logoColor=8ba3bf)](https://discord.com/app)
-[![Profile Views](https://komarev.com/ghpvc/?username=nikitchxd&color=4a607a&style=for-the-badge&label=VIEWS)](https://github.com/nikitchxd)
+<p>
+  <a href="https://soundcloud.com/nikitchxd"><img src="https://img.shields.io/badge/SoundCloud-161b22?style=for-the-badge&logo=soundcloud&logoColor=8ba3bf" alt="SoundCloud"/></a>
+  <a href="https://animeon.cc/user/nikitchxd"><img src="https://img.shields.io/badge/AnimeOn-161b22?style=for-the-badge&logo=anilist&logoColor=8ba3bf" alt="AnimeOn"/></a>
+  <a href="https://github.com/nikitchxd"><img src="https://komarev.com/ghpvc/?username=nikitchxd&color=4a607a&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
+</p>
 
 <br clear="right"/>
 
 ---
 
-## stats
-
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikitchxd&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&bg_color=0d1117&icon_color=6e85a3&title_color=8ba3bf&text_color=c9d1d9)
 
-![Streak](https://streak-stats.demolab.com/?user=nikitchxd&theme=dark&hide_border=true&background=0d1117&ring=6e85a3&fire=8ba3bf&currStreakLabel=8ba3bf&sideLabels=8b949e&dates=6e7681)
+[![Discord Live](https://lanyard.cnrad.dev/api/1516807379172200622?bg=0d1117&theme=dark&hideDiscrim=true&borderRadius=8px&idleMessage=tokyo%20rain...)](https://discord.com/users/1516807379172200622)
+
+[![AnimeOn](assets/animeon.svg)](https://animeon.cc/user/nikitchxd)
 
 </div>
 
