@@ -70,7 +70,7 @@ A quiet desktop companion for Windows written in C#. Contributed smoke test grou
 
 [![Discord Live](https://lanyard.cnrad.dev/api/1516807379172200622?bg=0d1117&theme=dark&hideDiscrim=true&borderRadius=8px&idleMessage=tokyo%20rain...)](https://discord.com/users/1516807379172200622)
 
-[![AnimeOn](assets/animeon.svg)](https://animeon.cc/user/nikitchxd)
+[![AnimeOn](https://aaa-nine-sage.vercel.app/api/card?provider=animeon&user=nikitchxd&theme=tokyo-rain&lang=ru)](https://animeon.cc/user/nikitchxd)
 
 </div>
 
